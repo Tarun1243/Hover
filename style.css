@@ -1,0 +1,22 @@
+.container{
+    width: 250px;
+    height: 250px;
+    border: 5px solid black;
+     background-image: url(assests/ShikharDhawan.jpg);
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+    filter: brightness(100%);
+}
+
+.hov{
+    color: white;
+    margin: 0px;
+    opacity: 0;
+    transition: all 1s linear 0s;
+}
+
+.container:hover>.hov{
+    opacity: 10;
+   
+}
